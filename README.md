@@ -5,7 +5,7 @@
 
 ## Integrantes do Grupo
 
-- (adicione os nomes dos integrantes aqui)
+- Leonardo Ceschim Taschin Rm554583
 
 ---
 
